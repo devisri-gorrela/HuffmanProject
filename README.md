@@ -6,7 +6,7 @@
 
 > **A high-performance, strictly memory-safe C++ command-line utility for compressing and decompressing arbitrary files using canonical Huffman Coding.**
 > 
-> *Developed by [@Komal-ai417](https://github.com/Komal-ai417)*
+> *Developed by [@devisri-gorrela](https://github.com/devisri-gorrela)*
 
 ---
 
